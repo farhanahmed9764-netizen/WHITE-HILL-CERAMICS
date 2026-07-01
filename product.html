@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product – White Hill Ceramics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-content">
+      <a href="index.html" class="logo-link"><h1 class="logo">WHITE HILL CERAMICS</h1></a>
+      <p class="tagline">Sculpting the Earth into your everyday elegance — Artistry in Every Glaze, Excellence in Every Sip</p>
+      <div class="search-container">
+        <div class="search-bar">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="searchInput" placeholder="Search products..." oninput="searchProducts(this.value)">
+          <button class="search-clear" id="searchClear" onclick="clearSearch()" style="display:none">✕</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+      <div class="owner-cards">
+        <div class="owner-card">
+          <div class="owner-avatar">R</div>
+          <div class="owner-info"><p class="owner-name">RIZWAN AHMED</p><p class="owner-phone">📞 +92 3215635556</p></div>
+          <a href="https://wa.me/923215635556?text=Hi%20Rizwan" target="_blank" class="whatsapp-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.352 0-4.55-.738-6.357-2.009l-.445-.312-2.637.884.884-2.637-.312-.445A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg></a>
+        </div>
+        <div class="owner-card">
+          <div class="owner-avatar">A</div>
+          <div class="owner-info"><p class="owner-name">AZLAN AHMED</p><p class="owner-phone">📞 +92 3008624156</p></div>
+          <a href="https://wa.me/923008624156?text=Hi%20Azlan" target="_blank" class="whatsapp-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.352 0-4.55-.738-6.357-2.009l-.445-.312-2.637.884.884-2.637-.312-.445A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-detail">
+    <a href="index.html" class="back-link">← Back to Collections</a>
+    <div class="detail-grid">
+      <div class="detail-image-wrap">
+        <img id="detailImage" src="" alt="" class="detail-image">
+      </div>
+      <div class="detail-info">
+        <h1 id="detailName" class="detail-name"></h1>
+        <p id="detailPrice" class="detail-price"></p>
+        <p class="detail-desc">High quality ceramic with best shining glaze. Handcrafted with care from Gujrat, Punjab.</p>
+        <ul class="detail-specs" id="detailSpecs"></ul>
+        <div class="detail-contact">
+          <p class="contact-title">📞 Contact for Wholesale Orders</p>
+          <p class="contact-info">Rizwan: +92 3215635556 | Azlan: +92 3008624156</p>
+          <div class="detail-wa-btns">
+            <a href="https://wa.me/923215635556" target="_blank" class="wa-order-btn">💬 WhatsApp Rizwan</a>
+            <a href="https://wa.me/923008624156" target="_blank" class="wa-order-btn">💬 WhatsApp Azlan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="floating-whatsapp">
+    <a href="https://wa.me/923215635556" target="_blank" class="float-wa-btn">💬 Rizwan</a>
+    <a href="https://wa.me/923008624156" target="_blank" class="float-wa-btn">💬 Azlan</a>
+  </div>
+  <footer class="site-footer">
+    <p>📍 Small Industrial Area, Gujrat, Punjab, Pakistan</p>
+    <p class="copyright">© 2026 WHITE HILL CERAMICS</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>loadProductFromURL();</script>
+</body>
+</html>
